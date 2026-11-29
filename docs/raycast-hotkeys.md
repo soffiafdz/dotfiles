@@ -14,7 +14,7 @@ Hotkeys to configure in Raycast to match dwm keybindings.
 
 | Hotkey | Extension | Command | dwm Equivalent | Status |
 |--------|-----------|---------|----------------|--------|
-| `Hyper + S` | Screenshot | Capture Area | `Super + S` (flameshot gui) | ✅ Configured |
+| `Hyper + S` | Screenshot | Capture Area | `Super + S` (maim -s) | ✅ Configured |
 | `Cmd + Shift + 3` | (macOS built-in) | Capture Fullscreen | `Super + Shift + S` | Stock macOS, nothing to set |
 | `Hyper + X` | Clipboard History | Clipboard History | `Super + X` (clipmenu) | ✅ Configured |
 | `Hyper + Backspace` | System | System Commands | `Super + Backspace` (sysaction) | ❌ Cannot use (conflict) |

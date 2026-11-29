@@ -137,8 +137,8 @@ This is an **accepted difference**. Window navigation will feel different but la
 | Push down in stack | Shift + J | — |
 | Push up in stack | Shift + K | — |
 | Focus master | V | — |
-| Screenshot | S | flameshot gui |
-| Full screenshot | Shift + S | flameshot full |
+| Screenshot | S | maim -s → clipboard |
+| Full screenshot | Shift + S | maim → ~/Pictures/screenshots |
 | Clipboard history | X | clipmenu |
 | Toggle gaps | Z | vanitygaps |
 | Reset gaps | Shift + Z | — |

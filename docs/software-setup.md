@@ -37,7 +37,7 @@ Reference for setting up machines after formatting.
 | **WM** | dwm | build from source | ~/Repos/dwm |
 | **Launcher** | dmenu | `pacman -S dmenu` | + dmenupass, dmenumount |
 | **Clipboard** | clipmenu | AUR | Super+X |
-| **Screenshots** | flameshot | `pacman -S flameshot` | |
+| **Screenshots** | maim + slop | `pacman -S maim slop xclip` | Super+S region to clipboard, Super+Shift+S full screen to ~/Pictures/screenshots |
 | **Media Server** | Jellyfin | rootless podman container, runit service (`jellyfin/README.md`) | Not from pacman; access from Fire TV, other devices |
 | **Containers** | podman, nvidia-container-toolkit | `pacman -S podman-docker buildah nvidia-container-toolkit` | Build host for cluster images; GPU via CDI. See `docs/containers.md` |
 | **Music Client** | Feishin | Flatpak or AUR | Jellyfin frontend |
